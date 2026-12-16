@@ -59,7 +59,7 @@ Currently focusing on:
 - Linux System Administration
 - Advanced DNS Administration
 - Network Infrastructure
-- IT Automation with Python and Bash
+- IT Automation with Bash (Learning)
 
 ## 🤝 Let's Connect
 - LinkedIn: [Connect with me](https://www.linkedin.com/in/mahmoud-alinaghi-860964456/)
