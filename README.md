@@ -1,4 +1,4 @@
-# Username
+
 IT Support | Linux System Administration | Network Support | IT Infrastructure | Hands-on Lab Projects
 # Hi, I'm Mahmoud 
 
@@ -62,8 +62,8 @@ Currently focusing on:
 - IT Automation with Python and Bash
 
 ## 🤝 Let's Connect
-
-- LinkedIn: www.linkedin.com/in/mahmoud-alinaghi-860964456
+- LinkedIn: [Connect with me](https://www.linkedin.com/in/mahmoud-alinaghi-860964456/)
+  
 
 ---
 
