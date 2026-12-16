@@ -63,7 +63,7 @@ Currently focusing on:
 
 ## 🤝 Let's Connect
 
-- LinkedIn: [My LinkedIn Profile](www.linkedin.com/in/mahmoud-alinaghi-860964456)
+- LinkedIn: www.linkedin.com/in/mahmoud-alinaghi-860964456
 
 ---
 
