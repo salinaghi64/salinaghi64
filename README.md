@@ -1,4 +1,4 @@
-# Hi, I'm Mahmoud 👋
+# Hi, I'm Mahmoud 
 
 ### Linux System Administration | IT Infrastructure | Aspiring DevOps Engineer
 
@@ -101,7 +101,6 @@ I'm particularly interested in opportunities where I can learn from experienced 
 ## 📫 Let's Connect
 
 - GitHub: https://github.com/salinaghi64
-- LinkedIn: [# Hi, I'm Mahmoud 👋
 
 ### Linux System Administration | IT Infrastructure | Aspiring DevOps Engineer
 
