@@ -1,70 +1,215 @@
+# Hi, I'm Mahmoud 👋
 
-IT Support | Linux System Administration | Network Support | IT Infrastructure | Hands-on Lab Projects
-# Hi, I'm Mahmoud 
+### Linux System Administration | IT Infrastructure | Aspiring DevOps Engineer
 
-### IT Support | Linux System Administration | Network Support
+I'm an IT professional with a background in Computer Hardware and experience in technical support within the banking technology sector.
 
-I'm an IT Support professional with a background in Computer Hardware and practical experience in technical support within the banking technology sector.
+My professional focus is on **Linux System Administration, IT Infrastructure, and DevOps**.
 
-I'm passionate about Linux administration, networking, IT infrastructure, and troubleshooting. I continuously improve my technical skills through hands-on labs, practical scenarios, and infrastructure projects.
+I believe in learning by building, troubleshooting, automating, and documenting real-world infrastructure environments.
 
-## 🛠️ Technical Skills
+I'm currently developing my practical skills in Linux server administration and infrastructure technologies, with a long-term goal of becoming a DevOps Engineer.
 
-**Operating Systems**
-- Linux (Rocky Linux)
-- Windows Server
+## 🎯 What I'm Working Toward
+
+Building a strong foundation in:
+
+- Linux System Administration
+- Server Deployment and Management
+- Infrastructure Troubleshooting
+- Networking and DNS Services
+- Web Server Administration
+- Bash Scripting and Automation
+- Git and Version Control
+- DevOps Tools and Practices
+- CI/CD Fundamentals
+- Infrastructure as Code
+
+## 🛠️ Technical Skills & Hands-on Experience
+
+**Linux & Server Administration**
+- Rocky Linux 9
+- SSH and systemd
+- Linux Users and Permissions
+- Service Management
+- Log Analysis and Troubleshooting
+- BIND DNS
+- Nginx and Apache Web Servers
 
 **Networking**
 - TCP/IP
 - Subnetting
-- DNS & DHCP
-- Routing & Switching
+- DNS and DHCP
 - Network Troubleshooting
+- Basic Routing and Switching
 
-**Linux Administration**
-- SSH
-- systemd
-- BIND DNS
-- Nginx
-- User & Permission Management
-- Linux Service Management
-
-**Tools & Platforms**
+**Virtualization & Lab Environments**
+- VMware Workstation
 - VirtualBox
-- VMware
 - PNETLab
-- Git & GitHub
 
-## 🚀 Hands-on Projects
+**Development & Automation**
+- Git and GitHub
+- Linux CLI
+- Bash Scripting (Currently Learning)
+- Python Fundamentals for Network Automation (Learning)
 
-I'm building and documenting practical IT infrastructure projects, including:
+## 🚀 Hands-on Infrastructure Projects
 
-- Linux System Administration Labs
-- BIND DNS – Primary & Secondary Server
-- Nginx Web Server Configuration
-- Windows Server Administration
-- Network Infrastructure Labs using PNETLab
+### 1. Primary & Secondary DNS Infrastructure
 
-## 🎯 Career Interests
+**Technology:** Rocky Linux 9 | BIND | DNS | Linux
 
-- IT Support
-- Linux Support
-- Network Support
-- Junior System Administrator
-- IT Infrastructure
+Designed and implemented a Primary and Secondary DNS environment in a virtual lab.
 
-## 📚 Continuous Learning
+Key activities:
+- BIND DNS installation and configuration
+- Primary and Secondary DNS setup
+- DNS Zone Management
+- Zone Transfer Configuration
+- DNS Query Validation using `dig`
+- Troubleshooting and Service Verification
 
-Currently focusing on:
+🔗 [View Project on GitHub](https://github.com/salinaghi64/bind-dns-primary-secondary-rocky9)
+
+## 📚 Current Learning Journey
+
+My current learning path is focused on developing practical infrastructure and automation skills:
+
+1. Linux System Administration
+2. Bash Scripting and Automation
+3. Web and DNS Infrastructure
+4. Git and GitHub Workflows
+5. Docker and Containerization
+6. CI/CD Pipelines
+7. Ansible and Infrastructure Automation
+8. Monitoring and Observability
+9. DevOps Engineering Practices
+
+## 🤝 Open to Opportunities
+
+I'm interested in connecting with technical teams and exploring opportunities such as:
+
+- Linux System Administrator Intern
+- Junior Linux Administrator
+- IT Infrastructure Support
+- DevOps Intern
+- Junior DevOps Engineer
+
+I'm particularly interested in opportunities where I can learn from experienced engineers, contribute to real infrastructure projects, and grow through hands-on technical challenges.
+
+## 📫 Let's Connect
+
+- GitHub: https://github.com/salinaghi64
+- LinkedIn: [# Hi, I'm Mahmoud 👋
+
+### Linux System Administration | IT Infrastructure | Aspiring DevOps Engineer
+
+I'm an IT professional with a background in Computer Hardware and experience in technical support within the banking technology sector.
+
+My professional focus is on **Linux System Administration, IT Infrastructure, and DevOps**.
+
+I believe in learning by building, troubleshooting, automating, and documenting real-world infrastructure environments.
+
+I'm currently developing my practical skills in Linux server administration and infrastructure technologies, with a long-term goal of becoming a DevOps Engineer.
+
+## 🎯 What I'm Working Toward
+
+Building a strong foundation in:
+
 - Linux System Administration
-- Advanced DNS Administration
-- Network Infrastructure
-- IT Automation with Bash (Learning)
+- Server Deployment and Management
+- Infrastructure Troubleshooting
+- Networking and DNS Services
+- Web Server Administration
+- Bash Scripting and Automation
+- Git and Version Control
+- DevOps Tools and Practices
+- CI/CD Fundamentals
+- Infrastructure as Code
 
-## 🤝 Let's Connect
-- LinkedIn: [Connect with me](https://www.linkedin.com/in/mahmoud-alinaghi-860964456/)
-  
+## 🛠️ Technical Skills & Hands-on Experience
+
+**Linux & Server Administration**
+- Rocky Linux 9
+- SSH and systemd
+- Linux Users and Permissions
+- Service Management
+- Log Analysis and Troubleshooting
+- BIND DNS
+- Nginx and Apache Web Servers
+
+**Networking**
+- TCP/IP
+- Subnetting
+- DNS and DHCP
+- Network Troubleshooting
+- Basic Routing and Switching
+
+**Virtualization & Lab Environments**
+- VMware Workstation
+- VirtualBox
+- PNETLab
+
+**Development & Automation**
+- Git and GitHub
+- Linux CLI
+- Bash Scripting (Currently Learning)
+- Python Fundamentals for Network Automation (Learning)
+
+## 🚀 Hands-on Infrastructure Projects
+
+### 1. Primary & Secondary DNS Infrastructure
+
+**Technology:** Rocky Linux 9 | BIND | DNS | Linux
+
+Designed and implemented a Primary and Secondary DNS environment in a virtual lab.
+
+Key activities:
+- BIND DNS installation and configuration
+- Primary and Secondary DNS setup
+- DNS Zone Management
+- Zone Transfer Configuration
+- DNS Query Validation using `dig`
+- Troubleshooting and Service Verification
+
+🔗 [View Project on GitHub](https://github.com/salinaghi64/bind-dns-primary-secondary-rocky9)
+
+## 📚 Current Learning Journey
+
+My current learning path is focused on developing practical infrastructure and automation skills:
+
+1. Linux System Administration
+2. Bash Scripting and Automation
+3. Web and DNS Infrastructure
+4. Git and GitHub Workflows
+5. Docker and Containerization
+6. CI/CD Pipelines
+7. Ansible and Infrastructure Automation
+8. Monitoring and Observability
+9. DevOps Engineering Practices
+
+## 🤝 Open to Opportunities
+
+I'm interested in connecting with technical teams and exploring opportunities such as:
+
+- Linux System Administrator Intern
+- Junior Linux Administrator
+- IT Infrastructure Support
+- DevOps Intern
+- Junior DevOps Engineer
+
+I'm particularly interested in opportunities where I can learn from experienced engineers, contribute to real infrastructure projects, and grow through hands-on technical challenges.
+
+## 📫 Let's Connect
+
+- GitHub: https://github.com/salinaghi64
+- LinkedIn: [www.linkedin.com/in/mahmoud-alinaghi-860964456]
 
 ---
 
-*Learn • Practice • Troubleshoot • Build • Grow*
+**Learning Linux. Building Infrastructure. Automating Operations. Growing Toward DevOps.**]
+
+---
+
+**Learning Linux. Building Infrastructure. Automating Operations. Growing Toward DevOps.**
